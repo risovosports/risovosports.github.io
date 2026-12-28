@@ -258,3 +258,6 @@
     aspect-ratio:1600 / 700;
   }
 }
+
+/* Six-step process: 3 per row, 1 per row on phones */
+@media(min-width:761px){.numbered article:nth-child(3n){border-right:0}.numbered article:nth-child(n+4){border-top:1px solid var(--line)}}

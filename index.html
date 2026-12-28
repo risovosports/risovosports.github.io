@@ -3,10 +3,8 @@
  <head>
   <meta charset="utf-8"/>
   <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <title>
-   RISOVO SPORTS
-  </title>
-  <meta content="RISOVO SPORTS — Beyond the Field. Behind the Sport." name="description"/>
+  <title>RISOVO SPORTS | Sports Consultancy in Chennai</title>
+  <meta content="Athlete management, sports operations and sponsorship development for athletes, clubs, academies and event teams." name="description"/>
   <link href="styles.css" rel="stylesheet"/>
  </head>
  <body>
@@ -319,14 +317,14 @@
          How We Work
         </div>
         <h2>
-         Understand. Build. Execute.
+         From understanding to improvement.
         </h2>
        </div>
        <p class="intro">
         A practical process designed around real sports challenges and measurable next steps.
        </p>
       </div>
-      <div class="numbered" style="margin-top:42px;grid-template-columns:repeat(5,1fr)">
+      <div class="numbered">
        <article>
         <div class="big">
          01
@@ -376,10 +374,21 @@
          05
         </div>
         <h3>
+         Review
+        </h3>
+        <p>
+         Check what changed and what still needs work.
+        </p>
+       </article>
+       <article>
+        <div class="big">
+         06
+        </div>
+        <h3>
          Improve
         </h3>
         <p>
-         Measure progress and identify next steps.
+         Leave behind a stronger way of working.
         </p>
        </article>
       </div>
@@ -1220,7 +1229,7 @@
 const titles={home:"Home",about:"About",services:"Services",support:"Who We Support",approach:"Our Approach",contact:"Contact"};
 const sections={};
 function closeMenu(){const d=document.getElementById("drawer"),b=document.getElementById("menuBtn");if(d){d.classList.remove("open");b.classList.remove("open");b.setAttribute("aria-expanded","false")}}
-function showPage(key,update=true){key=key||"home";if(!pages[key])key="home";document.querySelectorAll(".page-view").forEach(x=>x.classList.toggle("active",x.dataset.page===key));document.querySelectorAll(".drawer a[data-page]").forEach(a=>a.classList.toggle("active",a.dataset.page===key));document.title=titles[key]+" | RISOVO SPORTS";closeMenu();if(update)history.replaceState(null,"","#"+key);window.scrollTo({top:0,behavior:"smooth"})}
+function showPage(key,update=true){key=key||"home";if(!pages[key])key="home";document.querySelectorAll(".page-view").forEach(x=>x.classList.toggle("active",x.dataset.page===key));document.querySelectorAll(".drawer a[data-page]").forEach(a=>a.classList.toggle("active",a.dataset.page===key));document.title=key==="home"?"RISOVO SPORTS | Sports Consultancy in Chennai":titles[key]+" | RISOVO SPORTS";closeMenu();if(update)history.replaceState(null,"","#"+key);window.scrollTo({top:0,behavior:"smooth"})}
 document.addEventListener("DOMContentLoaded",()=>{const b=document.getElementById("menuBtn"),d=document.getElementById("drawer");b.addEventListener("click",()=>{const o=d.classList.toggle("open");b.classList.toggle("open",o);b.setAttribute("aria-expanded",o)});d.querySelectorAll("a[data-page]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();showPage(a.dataset.page)}));document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMenu()});window.addEventListener("hashchange",()=>showPage(location.hash.slice(1)||"home",false));showPage(location.hash.slice(1)||"home",false);});
   </script>
  </body>
