@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08233D">
+<meta name="description" content="Learn about RISOVO SPORTS, our vision, mission and approach to building the structure behind sporting ambition.">
+<title>About RISOVO SPORTS | The Business Behind the Game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#08233D;--navy2:#061a2d;--orange:#FF6B00;--white:#F4F6F8;--muted:#bdcbd8;--line:rgba(255,255,255,.15)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--white);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.container{width:min(1180px,calc(100% - 48px));margin:auto}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 max(24px,calc((100vw - 1380px)/2));background:rgba(4,22,38,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.logo{display:flex;align-items:center}.logo img{width:76px;height:76px;object-fit:contain;border-radius:50%}
+nav{display:flex;gap:38px;align-items:center;font-weight:700}nav a{padding:10px 0;color:#edf2f7}nav a:hover,nav a.active{color:var(--orange)}nav a.active{border-bottom:2px solid var(--orange)}
+.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:9px 12px;font-size:22px;border-radius:4px}
+.hero{position:relative;min-height:410px;display:flex;align-items:center;overflow:hidden;background:linear-gradient(90deg,rgba(4,21,37,.98) 0%,rgba(4,21,37,.92) 36%,rgba(4,21,37,.3) 100%),url("images/hero.jpg") center 48%/cover}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:5px;background:linear-gradient(90deg,var(--orange),transparent 75%)}
+.hero-content{position:relative;z-index:1;padding:66px 0;max-width:600px}.eyebrow{color:var(--orange);font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:14px;display:flex;align-items:center;gap:14px}.eyebrow:before{content:"";width:42px;height:3px;background:var(--orange)}
+h1,h2,h3{font-family:Montserrat,sans-serif;margin:0;line-height:1.06}h1{font-size:clamp(3.3rem,7vw,6rem);font-weight:900;letter-spacing:-.055em;margin:22px 0}h1 span,.orange{color:var(--orange)}.hero p{font-size:18px;line-height:1.65;color:#e2eaf1;max-width:570px;margin:0}
+.section{padding:72px 0}.vision-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.info-card{min-height:155px;border:1px solid var(--orange);border-radius:12px;padding:28px 32px;display:flex;align-items:center;gap:26px;background:linear-gradient(135deg,rgba(4,23,40,.9),rgba(13,49,78,.65))}.icon{width:72px;height:72px;flex:0 0 72px;color:var(--orange)}.info-card h2{font-size:27px;margin-bottom:9px}.info-card p{margin:0;color:#dce5ed;line-height:1.55}
+.philosophy{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center;padding-top:68px}.art-frame{height:330px;border-radius:12px;overflow:hidden;position:relative;border:1px solid rgba(255,107,0,.55);background:#0d304f}.art-frame img{width:100%;height:100%;object-fit:cover;object-position:center 28%;display:block}.art-frame:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(3,18,32,.5))}
+.philosophy h2{font-size:clamp(2.1rem,4vw,3.5rem);margin:16px 0 18px;letter-spacing:-.04em}.philosophy p{font-size:17px;line-height:1.75;color:#d5e0e9;margin:0}
+.approach{padding:76px 0 88px;border-top:1px solid var(--line);margin-top:72px}.approach-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:38px}.approach-head h2{font-size:clamp(2.4rem,5vw,4rem);margin-top:14px}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.step{padding:22px 18px;border-left:2px solid var(--orange);background:rgba(4,22,38,.45);min-height:180px}.step-number{font-family:Montserrat,sans-serif;color:var(--orange);font-weight:900;font-size:14px;letter-spacing:.12em}.step h3{font-size:20px;margin:18px 0 10px}.step p{color:#cbd8e3;line-height:1.55;margin:0;font-size:15px}
+.cta{padding:42px;border:1px solid rgba(255,107,0,.55);border-radius:12px;background:linear-gradient(115deg,#061a2d,#103451);display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:76px}.cta h2{font-size:clamp(1.7rem,3vw,2.6rem);margin-top:12px}.cta p{color:#cbd8e3;margin:10px 0 0}.btn{display:inline-block;background:var(--orange);color:white;padding:15px 22px;font-weight:800;border:1px solid var(--orange);white-space:nowrap}.btn:hover{background:transparent;color:var(--orange)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#aebdca;font-size:14px}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-inner strong{color:white;letter-spacing:.08em}
+@media(max-width:800px){header{height:72px}.logo img{width:64px;height:64px}.menu{display:block}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#061a2d;padding:18px 24px 24px;flex-direction:column;align-items:flex-start;gap:12px;border-bottom:1px solid var(--line)}nav.open{display:flex}.hero{min-height:460px;background-position:58% center}.hero-content{padding:54px 0}.vision-grid,.philosophy{grid-template-columns:1fr}.info-card{padding:24px}.philosophy{gap:28px}.art-frame{height:280px}.steps{grid-template-columns:1fr 1fr}.approach-head{display:block}.cta{align-items:flex-start;flex-direction:column}.footer-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.container{width:calc(100% - 36px)}h1{font-size:3.15rem}.hero p{font-size:16px}.section{padding:52px 0}.info-card{gap:16px;padding:20px}.icon{width:54px;height:54px;flex-basis:54px}.info-card h2{font-size:21px}.steps{grid-template-columns:1fr}.step{min-height:auto}.art-frame{height:240px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html" aria-label="RISOVO SPORTS home"><img src="images/logo.png" alt="RISOVO SPORTS logo"></a>
+  <button class="menu" aria-label="Open navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  <nav>
+    <a href="index.html">Home</a>
+    <a class="active" href="about.html">About</a>
+    <a href="index.html#services">Services</a>
+    <a href="index.html#who-we-support">Who We Support</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <div class="container"><div class="hero-content">
+    <div class="eyebrow">About RISOVO Sports</div>
+    <h1>OUR<br><span>STORY.</span></h1>
+    <p>Across emerging sport, potential is everywhere. But access to professional guidance, structured operations and commercial opportunities is not always equal. RISOVO SPORTS was created to help close that gap.</p>
+  </div></div>
+</section>
+<section class="section container">
+  <div class="vision-grid">
+    <article class="info-card">
+      <svg class="icon" viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="3"><circle cx="31" cy="40" r="22"/><circle cx="31" cy="40" r="12"/><path d="M31 40 60 11M47 12h13v13M48 24l10 10"/></svg>
+      <div><h2>OUR VISION</h2><p>To help build a stronger, more structured and professionally supported sporting ecosystem in India and beyond.</p></div>
+    </article>
+    <article class="info-card">
+      <svg class="icon" viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="3"><path d="M10 59 34 18l28 41H10Z"/><path d="M34 18V7m0 5h18l-7 7 7 7H34M23 59l13-19 13 19"/></svg>
+      <div><h2>OUR MISSION</h2><p>To support athletes, clubs, academies and sports organisations with practical guidance, operational thinking and stronger commercial opportunities.</p></div>
+    </article>
+  </div>
+  <div class="philosophy">
+    <div class="art-frame"><img src="images/academies-support.jpg" alt="Illustrated football academy training scene"></div>
+    <div>
+      <div class="eyebrow">Our Philosophy</div>
+      <h2>THE BUSINESS<br>BEHIND THE <span class="orange">GAME.</span></h2>
+      <p>We believe sport creates its greatest impact when performance, people and opportunity are supported by the right structures. Our work goes beyond what happens on the field. We focus on athlete positioning, professional development, operational planning, brand development and sponsorship opportunities that help sporting ambitions move forward.</p>
+    </div>
+  </div>
+</section>
+<section class="approach">
+  <div class="container">
+    <div class="approach-head"><div><div class="eyebrow">Our Approach</div><h2>HOW WE <span class="orange">WORK.</span></h2></div><p style="max-width:420px;color:#cbd8e3;line-height:1.65;margin:0">A practical process that turns sporting needs into clear priorities, purposeful action and long-term progress.</p></div>
+    <div class="steps">
+      <article class="step"><div class="step-number">01 / UNDERSTAND</div><h3>Understand</h3><p>We listen, assess the current situation and identify goals, needs and challenges.</p></article>
+      <article class="step"><div class="step-number">02 / STRATEGISE</div><h3>Strategise</h3><p>We shape practical recommendations, clear plans and focused priorities.</p></article>
+      <article class="step"><div class="step-number">03 / EXECUTE</div><h3>Execute</h3><p>We support implementation, coordination and the work required to move forward.</p></article>
+      <article class="step"><div class="step-number">04 / DEVELOP</div><h3>Develop</h3><p>We review progress and help identify opportunities for sustainable growth.</p></article>
+    </div>
+  </div>
+</section>
+<section class="container">
+  <div class="cta"><div><div class="eyebrow">Build Beyond The Field</div><h2>LET'S MOVE SPORT FORWARD.</h2><p>Have a project, challenge or partnership in mind? Let's start a conversation.</p></div><a class="btn" href="mailto:RISOVOSPORTS@GMAIL.COM">GET IN TOUCH ↗</a></div>
+</section>
+</main>
+<footer><div class="container footer-inner"><strong>RISOVO SPORTS</strong><span>THE BUSINESS BEHIND THE GAME.</span><span>© RISOVO SPORTS</span></div></footer>
+</body>
+</html>
