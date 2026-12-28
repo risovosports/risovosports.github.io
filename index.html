@@ -39,7 +39,7 @@
     .site-header { position: absolute; z-index: 20; inset: 0 0 auto; border-bottom: 1px solid rgba(255,255,255,.14); }
     .nav-wrap { height: 82px; display: flex; align-items: center; justify-content: space-between; }
     .brand { display: inline-flex; align-items: center; gap: 11px; font-family: "Montserrat", sans-serif; font-size: 1.02rem; font-weight: 900; letter-spacing: .07em; }
-    .brand-logo { width: 58px; height: 58px; object-fit: contain; display: block; flex: 0 0 auto; }
+    .brand-logo { width: 76px; height: 76px; object-fit: contain; display: block; flex: 0 0 auto; }
     .nav-links { display: flex; align-items: center; gap: 34px; list-style: none; margin: 0; padding: 0; }
     .nav-links a { font-size: .83rem; color: rgba(255,255,255,.86); transition: color .2s; }
     .nav-links a:hover { color: var(--orange); }
@@ -131,7 +131,7 @@
     }
     @media (max-width: 640px) {
       .container { width: min(var(--max), calc(100% - 36px)); }
-      .nav-wrap { height: 72px; } .brand-logo { width: 50px; height: 50px; }
+      .nav-wrap { height: 78px; } .brand-logo { width: 66px; height: 66px; }
       .menu-toggle { display: block; }
       .nav-links { display: none; position: absolute; top: 72px; left: 0; right: 0; background: #071f35; padding: 22px 24px 26px; flex-direction: column; align-items: stretch; gap: 20px; border-bottom: 1px solid var(--line); }
       .nav-links.open { display: flex; }
@@ -165,7 +165,7 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="#home" aria-label="RISOVO SPORTS home">
-        <img class="brand-logo" src="images/risovo-logo.png" alt="RISOVO SPORTS logo"><span>RISOVO SPORTS</span>
+        <img class="brand-logo" src="images/logo.png" alt="RISOVO SPORTS logo">
       </a>
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" onclick="toggleMenu()">☰</button>
       <ul class="nav-links" id="navLinks">
@@ -330,7 +330,7 @@
   <footer>
     <div class="container footer-inner">
       <div class="footer-brand">
-        <a class="brand" href="#home"><img class="brand-logo" src="images/risovo-logo.png" alt="RISOVO SPORTS logo"><span>RISOVO SPORTS</span></a>
+        <a class="brand" href="#home"><img class="brand-logo" src="images/logo.png" alt="RISOVO SPORTS logo"></a>
         <p>Building the structure behind sporting ambition.</p>
       </div>
       <div class="footer-links">
